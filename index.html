@@ -1,0 +1,152 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+
+    <title>Formulario</title>
+
+    <!-- Bootstrap 5 -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
+
+</head>
+
+<body>
+
+    <div class="container mt-5">
+
+        <h3 class="mb-4">FORMULARIO</h3>
+
+        <form>
+
+            <div class="row mb-3">
+                <label class="col-md-3 col-form-label">Nombres:</label>
+                <div class="col-md-6">
+                    <input type="text" class="form-control" oninput="this.value=this.value.replace(/[^a-zA-ZáéíóúÁÉÍÓÚñÑ\s]/g,'')">
+                </div>
+            </div>
+
+
+            <div class="row mb-3">
+                <label class="col-md-3 col-form-label">Número de cédula:</label>
+                <div class="col-md-6">
+                <input type="text" class="form-control" maxlength="10"oninput="this.value=this.value.replace(/[^0-9]/g,'')">
+                </div>
+            </div>
+
+
+            <div class="row mb-3">
+                <label class="col-md-3 col-form-label">Fecha de nacimiento:</label>
+                <div class="col-md-6">
+                    <input type="date" class="form-control">
+                </div>
+            </div>
+
+            <div class="row mb-3">
+                <label class="col-md-3 col-form-label">Ciudad:</label>
+                <div class="col-md-6">
+                    <input type="text" class="form-control" oninput="this.value=this.value.replace(/[^a-zA-ZáéíóúÁÉÍÓÚñÑ\s]/g,'')">
+                </div>
+            </div>
+
+            <div class="row mb-3">
+                <label class="col-md-3 col-form-label">Correo electrónico:</label>
+                <div class="col-md-6">
+                    <input type="email" class="form-control">
+                </div>
+            </div>
+
+            <div class="row mb-3">
+                <label class="col-md-3 col-form-label">Teléfono:</label>
+                <div class="col-md-6">
+                    <input type="text" class="form-control" maxlength="10"oninput="this.value=this.value.replace(/[^0-9]/g,'')">
+                </div>
+            </div>
+
+            <div class="row mb-3">
+                <label class="col-md-3 col-form-label">Dirección:</label>
+                <div class="col-md-6">
+                    <textarea class="form-control" rows="3"></textarea>
+                </div>
+            </div>
+
+            <div class="row mb-3">
+                <label class="col-md-3 col-form-label">Estado Civil:</label>
+                <div class="col-md-6">
+                    <select class="form-select">
+                        <option selected>Seleccione...</option>
+                        <option>Soltero</option>
+                        <option>Casado</option>
+                        <option>Divorciado</option>
+                        <option>Viudo</option>
+                    </select>
+                </div>
+            </div>
+
+
+            <div class="row mb-3">
+                <label class="col-md-3 col-form-label">Etnia:</label>
+                <div class="col-md-6">
+                    <select class="form-select">
+                        <option selected>Seleccione...</option>
+                        <option>Mestizo</option>
+                        <option>Indígena</option>
+                        <option>Afroecuatoriano</option>
+                        <option>Blanco</option>
+                        <option>Montubio</option>
+                    </select>
+                </div>
+            </div>
+
+            <div class="row mb-3">
+                <label class="col-md-3 col-form-label">Género:</label>
+                <div class="col-md-6">
+                    <div class="form-check form-check-inline">
+                        <input class="form-check-input" type="radio" name="genero">
+                        <label class="form-check-label">Masculino</label>
+                    </div>
+
+                    <div class="form-check form-check-inline">
+                        <input class="form-check-input" type="radio" name="genero">
+                        <label class="form-check-label">Femenino</label>
+                    </div>
+                </div>
+            </div>
+
+            <div class="row mb-3">
+                <label class="col-md-3 col-form-label">Usted:</label>
+                <div class="col-md-6">
+
+                    <div class="form-check">
+                        <input class="form-check-input" type="checkbox">
+                        <label class="form-check-label">Fuma</label>
+                    </div>
+
+                    <div class="form-check">
+                        <input class="form-check-input" type="checkbox">
+                        <label class="form-check-label">Toma alcohol</label>
+                    </div>
+
+                    <div class="form-check">
+                        <input class="form-check-input" type="checkbox">
+                        <label class="form-check-label">Consume drogas</label>
+                    </div>
+
+                </div>
+            </div>
+
+
+            <div class="row">
+                <div class="col-md-6 offset-md-3">
+                    <button class="btn btn-primary">Guardar</button>
+                </div>
+            </div>
+
+        </form>
+
+    </div>
+
+</body>
+
+</html>
